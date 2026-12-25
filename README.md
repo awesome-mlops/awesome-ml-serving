@@ -1,6 +1,7 @@
 # awesome-ml-serving
 A curated list of awesome open source and commercial platforms for serving models in production 🚀 
 
+* [Apidly Cloud](https://apidly.com/): Managed GPU servers and serverless endpoints for AI, billed by the second from prepaid credit.
 * [Banana](https://banana.dev): Host your ML inference code on serverless GPUs and integrate it into your app with one line of code.
 * [BentoML](https://github.com/bentoml/BentoML): Open-source platform for high-performance ML model serving.
 * [BudgetML](https://github.com/ebhy/budgetml): Deploy a ML inference service on a budget in less than 10 lines of code.
